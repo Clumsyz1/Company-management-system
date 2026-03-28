@@ -38,20 +38,6 @@
 | **Use**        | Use_ID, Project_ID                                                                                                              | การใช้วัสดุในโปรเจกต์ |
 | **Use_Detail** | Use_ID, Product_ID, Amount, Status_Buy                                                                                          | รายละเอียดการใช้วัสดุ |
 
-### 🔗 ความสัมพันธ์ระหว่างตาราง (Relationships)
-
-```
-Customer ──────────── Project ──────────── Invoice
-                         │
-                         ├──── Use ──── Use_Detail ──── Product
-                         │
-                         └──── Buy ──── Buy_Detail ──── Product
-                                 │
-                              Supplier
-
-Employees ─────────── Project
-```
-
 ---
 
 ## 🖥️ ฟอร์มในระบบ (Forms)
